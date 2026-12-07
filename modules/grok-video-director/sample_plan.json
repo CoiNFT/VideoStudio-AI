@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ve_001",
+    "startMs": 0,
+    "endMs": 4800,
+    "type": "motion_graphic",
+    "description": "Opening establishing shot introducing the theme of AI-driven transformation in content creation",
+    "visualPrompt": "Cinematic wide shot of a sleek digital workspace where abstract neural network strands and glowing data particles gracefully morph into organized video timelines, image frames, and text blocks, set against a deep charcoal background with subtle cyan and soft white accents, high-end tech aesthetic, shallow depth of field",
+    "animation": "slow_push_in_with_particle_flow",
+    "purpose": "Establish the core theme of transformation and set a professional, forward-looking tone"
+  },
+  {
+    "id": "ve_002",
+    "startMs": 1200,
+    "endMs": 4800,
+    "type": "dynamic_caption",
+    "description": "Key phrase highlight for the opening statement",
+    "visualPrompt": "Clean sans-serif text reading 'AI is transforming content creation' appearing in elegant white with subtle cyan underline, positioned lower-third, minimal and highly legible",
+    "animation": "fade_up_and_hold",
+    "purpose": "Reinforce the primary message and improve accessibility and retention"
+  },
+  {
+    "id": "ve_003",
+    "startMs": 4500,
+    "endMs": 5200,
+    "type": "transition",
+    "description": "Cinematic cut between transformation theme and automation process",
+    "visualPrompt": "Soft light-bleed wipe combined with subtle scale and opacity dissolve, maintaining continuity of color palette and depth",
+    "animation": "light_bleed_dissolve",
+    "purpose": "Create a smooth, professional narrative bridge without visual distraction"
+  },
+  {
+    "id": "ve_004",
+    "startMs": 5000,
+    "endMs": 10500,
+    "type": "illustration",
+    "description": "Comparative visual showing the shift from manual labor to intelligent automation",
+    "visualPrompt": "Split-composition motion graphic: left side depicts a cluttered traditional editing timeline with dense keyframes and manual scrubbing; right side reveals the same timeline becoming clean and structured as glowing AI nodes automatically arrange clips, color grades, and effects, soft volumetric lighting, professional production design",
+    "animation": "horizontal_reveal_with_smart_object_rearrangement",
+    "purpose": "Visually communicate efficiency gains and the practical impact of automation on editing workflows"
+  },
+  {
+    "id": "ve_005",
+    "startMs": 6200,
+    "endMs": 10500,
+    "type": "dynamic_caption",
+    "description": "Supporting caption emphasizing time savings and assistance",
+    "visualPrompt": "Secondary lower-third text 'Hours of work → Intelligent assistance' in refined typography with a subtle animated progress indicator",
+    "animation": "slide_in_from_left_with_progress_line",
+    "purpose": "Highlight the practical benefit of automation while remaining understated"
+  },
+  {
+    "id": "ve_006",
+    "startMs": 10200,
+    "endMs": 11000,
+    "type": "transition",
+    "description": "Thoughtful shift toward the human element",
+    "visualPrompt": "Gentle rack-focus style dissolve that softens the technological elements and introduces warmer human tones",
+    "animation": "soft_focus_dissolve",
+    "purpose": "Signal a tonal and thematic pivot from technology to human value"
+  },
+  {
+    "id": "ve_007",
+    "startMs": 10800,
+    "endMs": 15000,
+    "type": "cinematic_illustration",
+    "description": "Closing visual affirming the indispensable role of human creativity",
+    "visualPrompt": "Intimate medium shot of a creative professional's hands collaborating with a semi-transparent holographic AI interface; the human makes deliberate artistic decisions while the AI offers refined suggestions that adapt in real time, warm key light mixed with cool interface glow, shallow depth of field, contemplative atmosphere",
+    "animation": "slow_dolly_in_with_subtle_hand_and_interface_interaction",
+    "purpose": "Visually resolve the narrative by centering human judgment and creativity as essential"
+  },
+  {
+    "id": "ve_008",
+    "startMs": 11800,
+    "endMs": 15000,
+    "type": "dynamic_caption",
+    "description": "Final emphasis on the human contribution",
+    "visualPrompt": "Centered elegant text 'Human creativity remains essential' fading in with restrained opacity and soft letter spacing",
+    "animation": "gentle_fade_in_and_hold",
+    "purpose": "Leave the audience with a clear, memorable concluding statement that balances technology and humanity"
+  }
+]
