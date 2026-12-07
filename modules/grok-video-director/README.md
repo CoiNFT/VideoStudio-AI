@@ -56,14 +56,33 @@ Each event includes timing information, visual descriptions, animation suggestio
 
 ## Current Status
 
+## Current Status
+
 - [x] Initial Grok prompt experiment
 - [x] Structured visual plan generated
 - [x] Sample plan published
-- [ ] Automated JSON validation
-- [ ] Timeline Engine integration
+- [x] Automated JSON validation
+- [x] Timeline Engine integration
+- [x] GitHub Actions validation
 - [ ] Visual asset generation
 - [ ] Automated rendering
 - [ ] Grok API integration
+
+## Run the Prototype
+
+```bash
+python modules/grok-video-director/validate_and_map.py
+```
+
+The prototype validates Grok-generated visual events and
+remaps their timing after simulated video cuts.
+
+No external Python dependencies or API keys are required.
+
+## Continuous Integration
+
+[![Automated Tests](https://github.com/CoiNFT/VideoStudio-AI/actions/workflows/timeline-tests.yml/badge.svg)](https://github.com/CoiNFT/VideoStudio-AI/actions/workflows/timeline-tests.yml)
+
 
 ## Why Grok?
 
