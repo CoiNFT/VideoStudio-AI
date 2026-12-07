@@ -36,3 +36,8 @@ jobs:
 
       - name: Run functional example
         run: python example.py
+        
+      - name: Test Grok Video Director
+        working-directory: modules/grok-video-director
+        run: python validate_and_map.py
+
