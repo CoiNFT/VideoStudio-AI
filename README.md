@@ -8,6 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
+[![Timeline Engine Tests](https://github.com/CoiNFT/VideoStudio-AI/actions/workflows/timeline-tests.yml/badge.svg)](https://github.com/CoiNFT/VideoStudio-AI/actions/workflows/timeline-tests.yml)
+
+
 
 ## Overview
 
@@ -48,6 +51,7 @@ graph TD
 | FFmpeg | Audio and video processing |
 | Edge TTS | Voice generation |
 
+
 ## Roadmap
 
 - [x] Initial video production prototype
@@ -78,3 +82,21 @@ Independent AI Builder & Digital Creator from Brazil.
 
 - [GitHub](https://github.com/CoiNFT)
 - [YouTube](https://www.youtube.com/@coinft)
+
+## Public Prototype Modules
+
+### Timeline Engine
+
+A standalone Python module for frame-accurate visual event
+remapping after video cuts.
+
+- Seven automated test scenarios
+- Executable demonstration
+- No external Python dependencies
+- Continuous integration with GitHub Actions
+
+[Explore the Timeline Engine](./modules/timeline-engine)
+
+[Technical Architecture](./docs/architecture.md)
+
+[View Automated Tests](https://github.com/CoiNFT/VideoStudio-AI/actions)
