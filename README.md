@@ -1,3 +1,5 @@
+![VideoStudio AI](./Banner%20futurista%20do%20VideoStudio%20AI.png)
+
 # 🎬 VideoStudio AI
 
 ### Intelligent Video Production for Independent Creators
