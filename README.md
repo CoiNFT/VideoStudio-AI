@@ -100,3 +100,44 @@ remapping after video cuts.
 [Technical Architecture](./docs/architecture.md)
 
 [View Automated Tests](https://github.com/CoiNFT/VideoStudio-AI/actions)
+
+## Grok Video Director
+
+![Grok](https://img.shields.io/badge/Grok-Experimental_Integration-black)
+![Validation](https://img.shields.io/badge/Validation-Passing-22C55E)
+
+An experimental AI-assisted video direction module that
+transforms narration into structured visual editing plans
+using Grok.
+
+### Validated Capabilities
+
+- Structured visual planning with Grok
+- Context-aware illustration prompts
+- Cinematic transition suggestions
+- Automated JSON validation
+- Frame-accurate timeline remapping
+- Continuous integration with GitHub Actions
+
+### Proof of Concept
+
+- 8 Grok-generated visual events processed
+- 7 automated timeline test scenarios passed
+- Successful GitHub Actions validation
+- No external Python dependencies
+
+### Next Development Goals
+
+- Direct Grok API integration
+- Grok Imagine visual asset generation
+- Intelligent audiovisual composition
+- Automated rendering of AI-generated visual plans
+
+The current prototype uses plans manually generated
+through Grok's web interface.
+
+[Explore Grok Video Director](./modules/grok-video-director)
+
+[View Grok-generated sample plan](./modules/grok-video-director/sample_plan.json)
+
+[View automated validation](https://github.com/CoiNFT/VideoStudio-AI/actions)
